@@ -129,7 +129,7 @@ streamlit run dashboard/app.py
 | `src/ai/` | Формування ознак та застосування навчених моделей |
 | `src/network/` | MQTT, перевірка пакетів та моніторинг зв’язку |
 | `src/database/` | SQLite, Supabase, синхронізація та очищення |
-| `src/navigation/` | Алгоритм D* Lite |
+| `src/navigation/` | Алгоритм D* |
 | `src/vision/` | Адаптер MobileNetV2 |
 | `src/control/` | BLE-інтерфейс та блокування фізичних дій |
 | `firmware/` | Прошивки ESP32-CAM, PRIZM Pro та опційного BLE-моста |
