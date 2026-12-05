@@ -1,0 +1,1 @@
+Included .joblib files are generated synthetic demonstration models, not original research models. metadata.json records features and scikit-learn version. No MobileNetV2 weights were supplied; add a verified float32 TFLite classifier and matching labels. Never load untrusted serialized models.

@@ -1,0 +1,8 @@
+user firepi
+topic read fire/packet
+topic write fire/ack
+topic write fire/mode/#
+user sector
+topic write fire/packet
+topic read fire/ack
+topic read fire/mode/#

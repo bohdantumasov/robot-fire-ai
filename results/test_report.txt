@@ -1,0 +1,11 @@
+test_bad_sensor (test_system.TestSystem.test_bad_sensor) ... ok
+test_dstar (test_system.TestSystem.test_dstar) ... ok
+test_duplicate_and_status (test_system.TestSystem.test_duplicate_and_status) ... ok
+test_fire (test_system.TestSystem.test_fire) ... ok
+test_history_and_cleanup (test_system.TestSystem.test_history_and_cleanup) ... ok
+test_protocol (test_system.TestSystem.test_protocol) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.766s
+
+OK

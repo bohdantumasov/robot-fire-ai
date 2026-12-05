@@ -1,0 +1,14 @@
+{
+  "fire_detection": {
+    "accuracy": 0.905
+  },
+  "fire_spread_prediction": {
+    "MAE": 0.27164615018100513
+  },
+  "fire_risk_assessment": {
+    "accuracy": 0.73
+  },
+  "suppression_readiness": {
+    "accuracy": 0.675
+  }
+}

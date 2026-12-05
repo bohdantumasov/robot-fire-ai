@@ -1,0 +1,12 @@
+[Unit]
+Description=Fire robot research monitor (no motion)
+After=network.target mosquitto.service
+[Service]
+Type=simple
+User=firebot
+WorkingDirectory=/opt/AI-Fire-Response-Robot
+ExecStart=/opt/AI-Fire-Response-Robot/.venv/bin/python main.py --live-monitor
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

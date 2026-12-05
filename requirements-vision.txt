@@ -1,0 +1,3 @@
+# Install separately on a compatible OS/Python; alternatively use OS OpenCV.
+opencv-python-headless
+# tflite-runtime if a wheel exists for your Python/CPU; alternatively ai-edge-litert.

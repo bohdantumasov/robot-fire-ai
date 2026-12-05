@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "features": [
+    "temp",
+    "humidity",
+    "pressure",
+    "gas",
+    "temp_delta",
+    "gas_delta",
+    "temp_mean",
+    "humidity_mean"
+  ],
+  "sklearn": "1.8.0",
+  "horizons_s": [
+    60,
+    300,
+    600
+  ]
+}
